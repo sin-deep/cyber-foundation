@@ -1,0 +1,30 @@
+# Linux and Networking Cheat Sheet (Task 1)
+
+## File System and Navigation
+
+- `pwd` — current directory
+- `ls -la` — hidden files and permissions
+- `cd <path>` — change directory
+
+## Permissions and Ownership
+
+- `chmod 644 <file>` — read/write owner, read others
+- `chmod +x <script.sh>` — make script executable
+- `chown <user>:<group> <file>` — change owner and group
+
+## Package Management (Debian / Kali)
+
+- `sudo apt update && sudo apt upgrade -y`
+- `dpkg -l | grep <pkg>` — check installed `.deb` package
+
+## Networking Diagnostics
+
+- `ip a` or `ifconfig` — interface IPs
+- `ping -c 4 <target_ip>` — reachability check
+- `ss -tulnp` or `netstat -tulnp` — listening ports
+- `traceroute <target_ip>` — hop path
+
+## Quick Theory Notes
+
+- **OSI Layers:** Physical, Data Link, Network, Transport, Session, Presentation, Application.
+- **TCP/IP and Web:** IP addressing, subnetting, NAT, DNS resolution, HTTP vs. HTTPS (TLS).

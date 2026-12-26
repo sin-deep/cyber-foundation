@@ -1,0 +1,2 @@
+ApexPlanet Task 1 - Cryptography Verification
+CIA Triad: Confidentiality, Integrity, Availability
